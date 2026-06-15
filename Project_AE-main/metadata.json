@@ -1,0 +1,6 @@
+{
+  "name": "USDF Archive Console",
+  "description": "2525년 시각 기준의 에테리온-06 특무시험비행대 정밀 데이터베이스 아카이브 및 부대원 통합 관리 터미널",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
